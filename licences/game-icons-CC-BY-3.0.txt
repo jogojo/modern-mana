@@ -1,0 +1,19 @@
+Icônes des nouvelles de Modern Mana (fins de descente et de journée)
+
+Formes tirées de game-icons.net (https://game-icons.net, dépôt https://github.com/game-icons/icons),
+sous licence Creative Commons Attribution 3.0 Unported (CC BY 3.0) :
+https://creativecommons.org/licenses/by/3.0/
+
+Icônes utilisées et leurs auteurs :
+- « upgrade » par Delapouite (http://delapouite.com) : niveau supérieur
+- « subway » par Delapouite : nouvelle station
+- « open-treasure-chest » par Skoll : butin
+- « high-five » par Lorc (http://lorcblog.blogspot.com) : nouvelle combinaison
+- « crossed-swords » par Lorc : pin's Combat
+- « heart-plus » par Zeromancer : pin's Survie
+- « ticket » par Delapouite : pin's Métro
+- « sofa » par Delapouite : pin's Appart
+- « character » par Delapouite : pin's d'un perso
+
+Modifications : couleurs, dégradés, contour, ombre portée ; les symboles des pin's sont réduits
+et posés sur un badge rond dessiné pour le jeu.
